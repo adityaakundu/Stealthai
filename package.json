@@ -1,0 +1,13 @@
+{
+  "name": "stealthai-bot",
+  "version": "1.0.1",
+  "description": "StealthAI - High Speed AI Assistant",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "openai": "^4.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
